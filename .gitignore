@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+
+# 敏感数据
+.env
+.env.*
+!.env.example
+config.yaml
+config.yml
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# Auth / Token 文件
+auths/
+*_auth.json
+*_token.json
+
+# 其他
+*.zip
+*.log
