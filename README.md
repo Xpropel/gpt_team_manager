@@ -1,3 +1,5 @@
+
+
 # GPT Team Manager
 
 ChatGPT Team 工作区管理工具，提供完整的 Team 成员管理、邀请、Token 获取等功能。支持 CLI 命令行和 Python API 两种使用方式。
@@ -25,6 +27,8 @@ pip install curl-cffi pyyaml
 |---|------|------|
 | `curl-cffi` | HTTP 请求（TLS 指纹模拟） | 是 |
 | `pyyaml` | 读取 config.yaml 配置文件 | 否（不用配置文件时可不装） |
+
+`get-token` / `get_team_token` 需要可导入的 `chatgpt_register` 模块（默认尝试项目根目录 `register/`，也可通过 `REGISTER_MODULE_PATH` 指定）。
 
 ## 配置
 
